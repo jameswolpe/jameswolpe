@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="website_basketball_animation.gif" alt="Hand-drawn basketball shot that ends on a James Wolpe sign" />
+  <img src="profile-intro.gif" alt="Hand-drawn basketball shot that ends on a James Wolpe sign" />
 </p>
 
 <!--
